@@ -1,0 +1,19 @@
+# Personal configuration files (contain credentials)
+config.js
+manifest.json
+
+# Build artifacts
+*.zip
+*.crx
+*.pem
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

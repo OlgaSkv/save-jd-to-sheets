@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "JD to Sheets",
+  "version": "1.0.0",
+  "description": "One-click: capture JD text + URL + date into a Google Sheet.",
+  "permissions": ["identity", "scripting", "activeTab", "storage"],
+  "host_permissions": ["https://sheets.googleapis.com/*",
+                      "*://*.linkedin.com/*",
+                      "*://*.greenhouse.io/*",
+                      "*://*.lever.co/*",
+                      "*://*.workday.com/*",
+                      "*://*.indeed.com/*"],
+  "oauth2": {
+    "client_id": "YOUR_CLIENT_ID_HERE.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/spreadsheets"]
+  },
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Save JD (date, URL, text)" }
+}
